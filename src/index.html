@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aniversário</title>
+
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles/main.scss">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+</head>
+
+<body>
+
+    <header class="hero">
+        <div class="container">
+            <img class="hero__logo" src="./images/ebac_logo.svg" alt="EBAC">
+            <p class="hero__text">Está chegando o grande dia! Vem comemorar comigo meu aniversário 🎂🎈 em: <span id="contador"></span></p>
+        </div>
+    </header>
+
+    <section class="event event--grad-2">
+        <div class="container" data-aos="fade-right">
+            <img class="event__image" src="./images/evento.png" alt="Front-End">
+            <div class="event__details">
+                <h2 class="event__details__title">Informações do Evento</h2>
+                <p class="event__details__description"><strong>Data: </strong>18/12/2025</p>
+                <p class="event__details__description"><strong>Hora: </strong>20 horas </p>
+                <p class="event__details__description"><strong>Local: </strong>Casa do Sidney</p>
+                <p class="event__details__description"><strong>Traje: </strong>anos 80</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="event event--grad-1">
+        <div class="container" data-aos="fade-right">
+            <img class="event__image" src="./images/evento2.png" alt="UI-UX">
+            <div class="event__details">
+                <h2 class="event__details__title">Vai ter o quê?</h2>
+                <p class="event__details__description">Comidas e bebidas: churrasco, petiscos e muito mais</p>
+                <p class="event__details__description">Muita música com DJs</p>
+                <p class="event__details__description">Atividades especiais: karaokê, jogos, bingo</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="event event--grad-2">
+        <div class="container" data-aos="fade-right">
+            <img class="event__image" src="./images/data.png" alt="Data Science">
+            <div class="event__details">
+                <h2 class="event__details__title">Quem vai estar lá?</h2>
+                <p class="event__details__description">Família, amigos, gente querida… só faltava você!</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="event event--grad-1">
+        <div class="container" data-aos="fade-right">
+            <div class="event__details">
+                <h2 class="event__details__title">Confirmação de Presença</h2>
+                <form class="form">
+                    <input type="text" placeholder="Nome">
+                    <input type="text" placeholder="Quantas pessoas vão com você?">
+                    <input type="text" placeholder="Observação">
+                    <a href="#" class="button button--primary">Confirmar presença</a> 
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="scripts/main.js"></script>
+</body>
+
+</html>

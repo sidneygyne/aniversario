@@ -1,0 +1,13 @@
+@use "../variables";
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 400px;
+
+    & input {
+        background-color: black;
+        height: 40px;
+    }
+}
